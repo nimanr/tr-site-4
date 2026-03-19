@@ -29,7 +29,7 @@ export function WelcomeLanding() {
             style={{ animationDelay: '0.1s' }}
           >
             <span className="inline-block rounded-full bg-white/10 px-4 py-1.5 text-xs font-data tracking-[0.15em] text-white/80 uppercase backdrop-blur-sm border border-white/10">
-              {agentName} &middot; yes! AI POWERED
+              {agentName} &middot; AI POWERED
             </span>
           </div>
 
